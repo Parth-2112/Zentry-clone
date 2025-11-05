@@ -1,14 +1,7 @@
 {
   "compilerOptions": {
-    // "strict": true,
-    // "forceConsistentCasingInFileNames": true,
-    // "noEmitOnError": false
-    "strict": true,                            // disable all strict type checks
-    "skipLibCheck": true,                    // skip type checking of declaration files
-    "noImplicitAny": false,                  // allow parameters without explicit types
-    "forceConsistentCasingInFileNames": true,   // keep safe, good to leave this on
-    "noEmitOnError": false,                  // allow build output even if errors exist
-    "suppressImplicitAnyIndexErrors": true      // suppress index signature errors
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
   },
   "files": [],
   "references": [
