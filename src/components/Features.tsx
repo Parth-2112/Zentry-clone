@@ -18,7 +18,7 @@ const BentoTilt : React.FC<BentoTiltProps> = ({children, className=''})=>{
     const [transformStyle, setTransformStyle] = useState('');
     const itemRef = useRef(null);
     
-    const handleMouseMove = (e) => {
+    const handleMouseMove = (e:any) => {
         if(!itemRef.current) return;
 
         const {left, top, width, height} = itemRef.current?.getBoundingClientRect();
@@ -33,7 +33,7 @@ const BentoTilt : React.FC<BentoTiltProps> = ({children, className=''})=>{
 
         setTransformStyle(newTransform);
     }
-
+    
     const handleMouseLeave = () => {
         setTransformStyle('');
     }
